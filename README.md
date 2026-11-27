@@ -9,7 +9,8 @@ A4 单页，下载即打印，适合期中阶段限时自测。
 
 ## 快速开始
 
-- 想打印：直接打开 [**exam.pdf**](exam.pdf)（已排成 A4 单页，无需调版面）。
+- 想打印：直接打开 [**exam.pdf**](exam.pdf)（已排成 A4 单页，无需调版面），
+  或从 [Releases](https://github.com/47685690/fudan_calculus_a_midterm/releases/latest) 下载最新版。
 - 想看图：打开 [exam.jpg](exam.jpg)。
 - 想存到本地：
 
