@@ -1,0 +1,7 @@
+# 统一换行符，避免不同系统克隆后出现混合行尾
+* text=auto eol=lf
+
+# 二进制文件不做文本转换
+*.jpg binary
+*.png binary
+*.pdf binary
