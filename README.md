@@ -62,11 +62,23 @@ git clone https://github.com/47685690/fudan_calculus_a_midterm.git
 .
 ├── README.md        # 本文件
 ├── LICENSE          # MIT 许可证
+├── exam.tex         # 题目源码（LuaLaTeX）
 ├── exam.pdf         # A4 打印版（推荐）
-├── exam.jpg         # 图片版，1221 × 1520
+├── exam.jpg         # 图片版，1241 × 1754
 ├── .gitattributes   # 换行符与二进制文件规则
 └── .gitignore
 ```
+
+## 修改与编译
+
+题面是 LaTeX 源码 `exam.tex`，要改题直接改它，然后重新编译：
+
+```bash
+lualatex exam.tex                       # 生成 exam.pdf
+pdftoppm -jpeg -r 150 exam.pdf exam     # 可选：再出一张图
+```
+
+`exam.pdf` 与 `exam.jpg` 都是编译产物，改源码后请一并重新生成。
 
 ## 打印建议
 

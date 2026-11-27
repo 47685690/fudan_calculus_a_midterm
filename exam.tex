@@ -1,0 +1,120 @@
+% !TeX program = lualatex
+% 微积分题选 —— 复旦大学《微积分 A》期中试题（回忆版）
+% 编译：lualatex exam.tex
+\documentclass[10pt,a4paper]{ctexart}
+\usepackage[top=1.45cm,bottom=1.35cm,left=1.85cm,right=1.85cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={复旦大学《微积分 A》期中试题（回忆版）},
+  pdfsubject={填空 6 题 + 解答 8 题，A4 单页},
+  pdfauthor={},
+  pdfcreator={},
+  pdfproducer={}
+}
+% 去掉 TeX 默认写入的引擎、时间、文件名等可选元数据
+\pdfvariable suppressoptionalinfo=1023
+
+\definecolor{accent}{HTML}{8B1A1A}
+\definecolor{muted}{HTML}{5A5A5A}
+
+
+\newfontfamily\symfont{SimSun}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.04}
+\setlength{\abovedisplayskip}{3pt}
+\setlength{\belowdisplayskip}{3pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{2pt}
+
+% 大题标题：暗红粗体 + 细线
+\newcommand{\sechead}[1]{%
+  \par\vspace{0.95em}%
+  \noindent{\color{accent}\sffamily\bfseries #1}\par
+  \vspace{-0.45em}{\color{accent!45}\rule{\linewidth}{0.5pt}}\par
+  \vspace{0.30em}}
+
+% 题目主体
+\newcommand{\q}[2]{%
+  \par\vspace{0.20em}%
+  \noindent\hangindent=1.75em\hangafter=1
+  \makebox[1.75em][l]{\bfseries #1.}\ignorespaces #2\par}
+
+% 小问 ① ②
+\newcommand{\ii}[2]{%
+  \par\vspace{0.06em}%
+  \noindent\hspace*{2.05em}\hangindent=1.55em\hangafter=1
+  \makebox[1.55em][l]{{\symfont #1}}\ignorespaces #2\par}
+
+\begin{document}
+
+% ── 页眉块 ──────────────────────────────────────────────
+\noindent{\sffamily\scriptsize\color{muted}\addfontfeatures{LetterSpace=18}HANDWRITTEN → TYPESET}\par
+\vspace{0.15em}
+{\sffamily\bfseries\fontsize{19}{22}\selectfont 微积分题选}\par
+\vspace{0.30em}
+{\sffamily\small\color{muted}据手写原稿重排 · 填空 6 题 + 解答 8 题 · A4 单页打印版}\par
+\vspace{0.55em}
+{\color{accent}\rule{\linewidth}{1.1pt}}\par\vspace{1.2pt}
+{\color{accent!45}\rule{\linewidth}{0.4pt}}\par
+
+% ── 一、填空题 ──────────────────────────────────────────
+\sechead{一、填空题\quad 1 — 6}
+
+\q{1}{设 $f:[0,1]\to\mathbb{R}$ 单调不减，且 $\lim\limits_{n\to\infty} n f\!\left(\dfrac{1}{n}\right)=1$。求 $\lim\limits_{x\to 0^{+}}\dfrac{f(x)}{x}$。}
+
+\q{2}{设 $\lim\limits_{x\to 0^{+}}f(x)=\lim\limits_{x\to +\infty}f(x)=0$，$f(0)=1$。求 $a$，使对任意这样的 $f$，$f(x)=a$ 都有两个根。}
+
+\q{3}{由方程 $y+y^{3}=x$ 确定隐函数 $y=y(x)$，求 $y^{(5)}(0)$。}
+
+\q{4}{求 $\lim\limits_{n\to\infty}\sum\limits_{k=1}^{n}\dfrac{n}{n^{2}+nk+k^{2}}$。}
+
+\q{5}{设 $x\in(-1,1)$，$F(x)=\displaystyle\int_{0}^{x^{2}}\dfrac{dt}{1+\sqrt{t}}$。求 $m$，使 $F(x)$ 至多 $m$ 阶连续可导。}
+
+\q{6}{设 $\displaystyle\int_{-1}^{1}\dfrac{e^{x}-1-ax-bx^{2}}{x^{3}}\,dx$ 发散，但 Cauchy 主值存在，求 $(a,b)$ 满足的条件。}
+
+% ── 二、解答题 ──────────────────────────────────────────
+\sechead{二、解答题\quad 7 — 14}
+
+\q{7}{设 $x_{1}=1$，$x_{n+1}=\dfrac{x_{n}}{1+x_{n}^{2}}$（$n=1,2,\cdots$）。}
+\ii{①}{求 $\lim\limits_{n\to\infty}x_{n}\sqrt{n}$；}
+\ii{②}{求 $\lim\limits_{n\to\infty}\dfrac{x_{n}^{-2}-2n}{\ln n}$。}
+
+\q{8}{设 $0<|x|<\dfrac{\pi}{2}$，$g(x)=\left(\dfrac{\sin x}{x}\right)^{\frac{1}{1-\cos x}}$。}
+\ii{①}{若 $g$ 在 $x=0$ 处连续，用洛必达法则求 $g(0)$；}
+\ii{②}{用泰勒展开求 $\lim\limits_{x\to 0}\dfrac{g(x)-g(0)}{x^{2}}$。}
+
+\q{9}{设 $f\in C^{2}[0,1]$，$f(0)=f(1)=0$。}
+\ii{①}{证明：对任意 $x\in(0,1)$，存在 $\xi_{x}\in(0,1)$，使
+\[
+  f(x)=\frac{x(x-1)}{2}\,f''(\xi_{x});
+\]}
+\ii{②}{求最小的常数 $C$，使
+\[
+  \left|\int_{0}^{1}f(x)\,dx\right|\le C\max_{0\le x\le 1}\left|f''(x)\right|,
+\]
+\hspace*{2.05em}并说明所得 $C$ 不可再减小。}
+
+\q{10}{讨论方程 $x-1-\ln x=a(x-1)^{2}$（$x>0$）的正根个数随 $a$ 的变化。}
+
+\q{11}{设 $a\in(0,1)$。}
+\ii{①}{求不定积分 $\displaystyle\int\dfrac{d\theta}{1+a\cos\theta}$，$\theta\in(0,\pi)$；}
+\ii{②}{求 $I(a)=\displaystyle\int_{-1}^{1}\dfrac{\sqrt{1-x^{2}}}{1+ax}\,dx$。}
+
+\q{12}{设 $a\in[0,1]$，$D$ 是由 $y=1-x^{2}$ 与 $x$ 轴围成的区域。求 $D$ 绕直线 $x=a$ 旋转所得旋转体的体积 $V(a)$。}
+
+\q{13}{讨论 $\displaystyle\int_{0}^{+\infty}\dfrac{\sin x}{x^{p}}\,dx$：$p$ 取何值时条件收敛？何值时绝对收敛？何值时发散？}
+
+\q{14}{设 $A_{n}=\displaystyle\int_{0}^{1}\left(x\ln\dfrac{1}{x}\right)^{n}dx$。}
+\ii{①}{求 $A_{n}$ 的精确表达式；}
+\ii{②}{求 $a$，使 $\lim\limits_{n\to\infty}n^{a}e^{n}A_{n}$ 为非零常数，并求此极限。}
+
+\vfill
+{\color{black!25}\rule{\linewidth}{0.4pt}}\par
+\vspace{0.15em}
+{\sffamily\scriptsize\color{muted}微积分题选 · 共 14 题\hfill 填空 1—6 \textbar{} 解答 7—14}\par
+
+\end{document}
